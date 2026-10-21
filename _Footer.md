@@ -1,1 +1,1 @@
-test
+[Follow us on X!](https://x.com/InferenceEx) [Join us on Slack!](https://inferenceexchange.slack.com/join/shared_invite/zt-4bjeernk3-Pjscf0U~9b1PgVBxK_TWdA#/shared-invite/email)
