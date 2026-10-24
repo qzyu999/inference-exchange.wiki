@@ -1,7 +1,7 @@
 **Inference Exchange**
 
 - [Home](Home)
-- [Market Microstructure](Market-Microstructure)
+- [Market Microstructure & Smart Order Routing](Market Microstructure & Smart Order Routing)
 - [OCIP: Security and Attestation](OCIP-Security-and-Attestation)
 - [Economics and Operations](Economics-and-Operations)
 
