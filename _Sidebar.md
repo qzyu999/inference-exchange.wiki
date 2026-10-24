@@ -2,7 +2,7 @@
 
 - [Home](Home)
 - [Market Microstructure & Smart Order Routing](Market-Microstructure-&-Smart-Order-Routing)
-- [Open Confidential Inference Protocol (OCIP): Security & Attestation](Open-Confidential-Inference-Protocol-(OCIP):-Security-&-Attestation)
+- [Open Confidential Inference Protocol \(OCIP\): Security & Attestation](Open-Confidential-Inference-Protocol-(OCIP):-Security-&-Attestation)
 - [Economics and Operations](Economics-and-Operations)
 
 **Links**
